@@ -1,7 +1,6 @@
 # 🖼 이미지 변환 도구 (React + TypeScript)
 
 > 다양한 이미지 편집 기능을 제공하는 웹 도구입니다.  
-> ✨ [깃든(Ggiteun)] 프로젝트 테스트용으로도 유용하게 사용할 수 있습니다.
 
 ---
 
@@ -56,3 +55,4 @@ src/
 ```
 
 ## 🖼 미리보기
+<img width="545" height="855" alt="image" src="https://github.com/user-attachments/assets/f5f2b3d9-b2b9-42f7-882b-01bdc22076b6" />
